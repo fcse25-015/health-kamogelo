@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - MedRescue Botswana</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body class="bg-zinc-50 text-zinc-800">
+
+    <!-- Full Navbar -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="w-14 h-14 bg-[#003087] rounded-2xl flex items-center justify-center text-4xl shadow">🚑</div>
+                <div>
+                    <span class="text-3xl font-bold text-[#003087] heading">MedRescue</span>
+                    <p class="text-xs text-teal-600 -mt-1">MRI Botswana</p>
+                </div>
+            </div>
+            <div class="hidden md:flex gap-8 font-medium">
+                <a href="index.html" class="hover:text-teal-600 transition">Home</a>
+                <a href="services.html" class="hover:text-teal-600 transition">Services</a>
+                <a href="about.html" class="hover:text-teal-600 transition">About</a>
+                <a href="packages.html" class="hover:text-teal-600 transition">Packages</a>
+                <a href="contact.html" class="text-teal-600">Contact</a>
+            </div>
+            <a href="tel:992" class="bg-red-600 hover:bg-red-700 text-white px-8 py-3 rounded-full font-semibold flex items-center gap-2 transition">📞 CALL 992</a>
+        </div>
+    </nav>
+
+    <section class="py-24 bg-[#003087] text-white">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+            <div>
+                <h1 class="text-5xl heading font-bold mb-8">Get In Touch</h1>
+                <div class="space-y-6 text-lg">
+                    <p><i class="fas fa-phone mr-4"></i><strong>Emergency:</strong> 992</p>
+                    <p><i class="fas fa-phone mr-4"></i>+267 390 1601</p>
+                    <p><i class="fas fa-envelope mr-4"></i>medicaldesk@mri.co.bw</p>
+                    <p><i class="fas fa-map-marker-alt mr-4"></i>Plot 60601, Block 7, Gaborone</p>
+                </div>
+            </div>
+            <div class="bg-white/10 backdrop-blur p-10 rounded-3xl">
+                <form>
+                    <input type="text" placeholder="Your Name" class="w-full mb-6 bg-white/20 border border-white/30 rounded-2xl px-6 py-4 text-white placeholder:text-white/70">
+                    <input type="tel" placeholder="Phone Number" class="w-full mb-6 bg-white/20 border border-white/30 rounded-2xl px-6 py-4 text-white placeholder:text-white/70">
+                    <textarea placeholder="Your Message" rows="5" class="w-full mb-8 bg-white/20 border border-white/30 rounded-2xl px-6 py-4 text-white placeholder:text-white/70"></textarea>
+                    <button type="submit" class="w-full bg-teal-500 hover:bg-teal-600 py-5 rounded-2xl font-semibold btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-zinc-900 text-white py-12 text-center">
+        <p>&copy; 2026 MedRescue Botswana • MRI Limited</p>
+    </footer>
+</body>
+</html>
